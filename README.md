@@ -67,7 +67,9 @@ I build responsive web applications and practical software solutions using Pytho
 
 ## 🚀 Featured Projects
 
-### 📦 [StockWise — Inventory Management System](https://stock-wise-inventory-management-sys.vercel.app/dashboard)
+### 📦 StockWise — Inventory Management System
+
+[![Visit Project](https://img.shields.io/badge/Visit_Project-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://stock-wise-inventory-management-sys.vercel.app/dashboard)
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -85,7 +87,9 @@ A responsive inventory management application for monitoring products, suppliers
 
 ---
 
-### 🏨 [HostelEase — Hostel Leave Management System](https://hostel-leave-management-system-1.onrender.com)
+### 🏨 HostelEase — Hostel Leave Management System
+
+[![Visit Project](https://img.shields.io/badge/Visit_Project-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hostel-leave-management-system-1.onrender.com)
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -119,11 +123,23 @@ A full-stack leave management system with role-based workflows for Students, War
 
 ## 🎓 Education
 
-| Qualification | Institution | Period | Score |
-|---|---|---:|---:|
-| **B.Tech — CSE (AI)** | Parul University, Vadodara | 2022–2026 | **7.71 CGPA** |
-| **Senior Secondary** | SR Junior College, Nizamabad | 2020–2022 | **88.2%** |
-| **Secondary** | Vedham High School, Bhainsa | 2019–2020 | **10.0 CGPA** |
+### 1. Bachelor of Technology — Computer Science and Engineering (AI)
+
+- **Institution:** Parul University
+- **Duration:** 2022–2026
+- **Academic Score:** 7.71 CGPA
+
+### 2. Senior Secondary Education
+
+- **Institution:** SR Junior College
+- **Duration:** 2020–2022
+- **Academic Score:** 88.2%
+
+### 3. Secondary Education
+
+- **Institution:** Vedham High School
+- **Duration:** 2019–2020
+- **Academic Score:** 10.0 CGPA
 
 ---
 
