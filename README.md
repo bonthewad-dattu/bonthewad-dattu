@@ -1,4 +1,4 @@
-<div align="center">Hi, I'm Bonthewad Dattatri 👋
+<div align="center"><h1>Hi, I'm Bonthewad Dattatri 👋</h1>
 <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Python+Full-Stack+Developer;Building+responsive+web+applications;Python+%7C+Django+%7C+React+%7C+SQL">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Python+Full-Stack+Developer;Building+responsive+web+applications;Python+%7C+Django+%7C+React+%7C+SQL" alt="Animated typing introduction" />
 </a><p>
