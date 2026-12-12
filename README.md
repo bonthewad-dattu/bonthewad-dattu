@@ -1,76 +1,174 @@
-<div align="center"><h1>Hi, I'm Bonthewad Dattatri 👋</h1>
-<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Python+Full-Stack+Developer;Building+responsive+web+applications;Python+%7C+Django+%7C+React+%7C+SQL">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Python+Full-Stack+Developer;Building+responsive+web+applications;Python+%7C+Django+%7C+React+%7C+SQL" alt="Animated typing introduction" />
-</a><p>
-  <a href="https://bonthewad-dattatri-portfolio-f2gl.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-2F80ED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:sdbrothers333@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/bonthewad-dattatri-6867b2316/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/bonthewad-dattu"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://leetcode.com/u/Bonthewad_Dattatri/"><img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-</p></div>About Me
-I'm a Computer Science and Engineering graduate specializing in Artificial Intelligence and a Python Full-Stack Developer interested in building practical, user-focused web applications.
-- 🎓 B.Tech, Computer Science and Engineering — Parul University, Vadodara (2022–2026)
-- 💻 Comfortable working with Python, Django, JavaScript, React.js, and SQL.
-- 🔧 Interested in responsive frontend development, REST API integration, authentication, and database-backed applications.
-- 🌱 Continuously strengthening my full-stack development and problem-solving skills.
-- 🤝 Open to learning opportunities and collaboration on useful software projects.
-Technical Skills
-<div align="center">Category	Technologies
-Programming	Python · JavaScript · SQL
-Frontend	HTML5 · CSS3 · React.js · Tailwind CSS
-Backend	Django · Django REST Framework
-Databases	MySQL · SQLite
-Core Concepts	Object-Oriented Programming · REST APIs · CRUD · JWT Authentication
-Tools	Git · GitHub · VS Code · Postman
-Generative AI	ChatGPT · Generative AI Fundamentals
+from pathlib import Path
 
+readme = r'''<div align="center">
 
-</div>Featured Projects
-1. StockWise — Inventory Management System
-Tech Stack: React.js · JavaScript · React Router · localStorage
+# Bonthewad Dattatri
 
-A responsive inventory management application designed to help users monitor products, stock levels, suppliers, and inventory activity.
-- Built an interactive dashboard to track products, stock levels, and inventory activities.
-- Implemented product and supplier management with CRUD operations, search, and stock tracking.
-- Added dashboard analytics, low-stock alerts, inventory reports, and persistent data storage using localStorage.
+### Python Full-Stack Developer
+
+**Computer Science graduate | Open to entry-level Software Development opportunities**
+
+I build responsive web applications and practical software solutions using Python, Django, JavaScript, React.js, and SQL. I enjoy learning new technologies, solving problems, and turning ideas into useful applications.
+
 <p>
-  <a href="https://github.com/bonthewad-dattu/StockWise-Inventory-Management-System"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" alt="StockWise source code" /></a>
-  <a href="https://stock-wise-inventory-management-sys.vercel.app/dashboard"><img src="https://img.shields.io/badge/Live_Demo-Visit-2F80ED?style=for-the-badge&logo=vercel" alt="StockWise live demo" /></a>
-</p>2. HostelEase — Hostel Leave Management System
-Tech Stack: React.js · Python · Django · Django REST Framework · SQLite · Axios
+  <a href="https://bonthewad-dattatri-portfolio-f2gl.vercel.app/">Portfolio</a> •
+  <a href="mailto:sdbrothers333@gmail.com">Email</a> •
+  <a href="https://www.linkedin.com/in/bonthewad-dattatri-6867b2316/">LinkedIn</a> •
+  <a href="https://github.com/bonthewad-dattu">GitHub</a> •
+  <a href="https://leetcode.com/u/Bonthewad_Dattatri/">LeetCode</a>
+</p>
 
-A full-stack application that streamlines hostel leave requests and approval workflows through role-based access for Students, Wardens, and Admins.
-- Developed role-based workflows for submitting, reviewing, approving, and rejecting leave applications.
-- Integrated frontend components with REST APIs using Django REST Framework and Axios.
-- Implemented JWT authentication, SQLite database management with Django ORM, and role-specific dashboards.
-<p>
-  <a href="https://github.com/bonthewad-dattu/Hostel-Leave-Management-System"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" alt="HostelEase source code" /></a>
-  <a href="https://hostel-leave-management-system-1.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-Visit-2F80ED?style=for-the-badge&logo=render" alt="HostelEase live demo" /></a>
-</p>Internship Experience
-Web Development Intern — Talent Trek E-Learning Pvt. Ltd.
-December 2025 – April 2026
-- Built responsive e-learning interfaces for desktop, tablet, and mobile screens.
-- Integrated APIs to display dynamic content from backend services.
-- Debugged and resolved UI and functional issues to improve application stability.
-View Internship Certificate
-Education
-Qualification	Institution	Year	Result
-B.Tech — Computer Science and Engineering	Parul University, Vadodara	2022–2026	7.71 / 10 CGPA
-Senior Secondary Education	SR Junior College, Nizamabad	2020–2022	88.2%
-Secondary Education	Vedham High School, Bhainsa	2019–2020	10.0 / 10 CGPA
+<a href="mailto:sdbrothers333@gmail.com">
+  <img src="https://img.shields.io/badge/Contact_Me-sdbrothers333%40gmail.com-2F80ED?style=flat-square&logo=gmail&logoColor=white" alt="Email me" />
+</a>
+<a href="tel:+916300042820">
+  <img src="https://img.shields.io/badge/Phone-%2B91_6300042820-2F80ED?style=flat-square&logo=phone&logoColor=white" alt="Phone" />
+</a>
 
-
-GitHub Activity
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=bonthewad-dattu&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bonthewad-dattu&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" /><img src="https://streak-stats.demolab.com?user=bonthewad-dattu&hide_border=true&theme=transparent" alt="GitHub contribution streak" /></div>Soft Skills
-Communication · Problem Solving · Teamwork · Analytical Thinking · Adaptability · Leadership
-<div align="center">Let's Connect
-I'm always interested in connecting with developers, learning from others, and collaborating on meaningful projects.
-
-<a href="mailto:sdbrothers333@gmail.com">Email</a> ·
-<a href="https://www.linkedin.com/in/bonthewad-dattatri-6867b2316/">LinkedIn</a> ·
-<a href="https://bonthewad-dattatri-portfolio-f2gl.vercel.app/">Portfolio</a> ·
-<a href="https://leetcode.com/u/Bonthewad_Dattatri/">LeetCode</a>
-
-<sub>📍 India · Built with curiosity and a commitment to continuous learning.</sub>
 </div>
+
+---
+
+## About Me
+
+- 🎓 B.Tech in Computer Science and Engineering, specializing in Artificial Intelligence — **Parul University (2022–2026)**
+- 💻 Hands-on experience developing frontend interfaces, integrating REST APIs, and building full-stack applications.
+- 🔐 Familiar with CRUD operations, JWT authentication, Django ORM, and relational databases.
+- 🌱 Currently improving my full-stack development and problem-solving skills.
+- 🎯 Seeking an **entry-level Software Developer / Python Full-Stack Developer** opportunity.
+
+## Technical Skills
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,javascript,mysql" alt="Python, JavaScript and MySQL" />
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" alt="HTML, CSS, React and Tailwind CSS" />
+</p>
+
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=django" alt="Django" />
+  <img src="https://img.shields.io/badge/Django_REST_Framework-092E20?style=flat&logo=django&logoColor=white" alt="Django REST Framework" />
+</p>
+
+### Databases and Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,postman" alt="MySQL, SQLite, Git, GitHub, VS Code and Postman" />
+</p>
+
+### Core Concepts
+`Object-Oriented Programming` · `REST APIs` · `CRUD Operations` · `JWT Authentication` · `Generative AI Fundamentals`
+
+---
+
+## Featured Projects
+
+### StockWise — Inventory Management System
+
+**React.js · JavaScript · React Router · localStorage**
+
+A responsive inventory management application that helps users manage products, suppliers, stock levels, and inventory activity through a centralized dashboard.
+
+**Key Features**
+- Interactive dashboard for monitoring products, stock levels, and inventory activity.
+- Product and supplier management with create, read, update, and delete operations.
+- Search functionality and stock-level tracking.
+- Dashboard analytics, low-stock alerts, and inventory reports.
+- Persistent client-side data storage using `localStorage`.
+
+<p>
+  <a href="https://github.com/bonthewad-dattu/StockWise-Inventory-Management-System">
+    <img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View StockWise source code" />
+  </a>
+  <a href="https://stock-wise-inventory-management-sys.vercel.app/dashboard">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2F80ED?style=for-the-badge&logo=vercel&logoColor=white" alt="Open StockWise live demo" />
+  </a>
+</p>
+
+---
+
+### HostelEase — Hostel Leave Management System
+
+**React.js · Python · Django · Django REST Framework · SQLite · Axios**
+
+A full-stack hostel leave management application with role-based workflows for Students, Wardens, and Admins. It streamlines leave applications, reviews, and approval tracking.
+
+**Key Features**
+- Role-based access and dashboards for Students, Wardens, and Admins.
+- Leave application submission and application status tracking.
+- Warden workflows to review, approve, or reject leave requests.
+- REST API integration using Django REST Framework and Axios.
+- JWT authentication and SQLite database management using Django ORM.
+
+<p>
+  <a href="https://github.com/bonthewad-dattu/Hostel-Leave-Management-System">
+    <img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View HostelEase source code" />
+  </a>
+  <a href="https://hostel-leave-management-system-1.onrender.com">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2F80ED?style=for-the-badge&logo=render&logoColor=white" alt="Open HostelEase live demo" />
+  </a>
+</p>
+
+---
+
+## Internship Experience
+
+**Web Development Intern** — Talent Trek E-Learning Pvt. Ltd.  
+*December 2025 – April 2026*
+
+- Developed responsive e-learning interfaces for desktop, tablet, and mobile screens.
+- Integrated APIs to connect frontend components with backend data and display dynamic content.
+- Debugged and resolved UI and functional issues to improve application stability.
+
+[View Internship Certificate](https://drive.google.com/file/d/12S0tMSPFa920_SOOvY4cw_ZRZ92FFRHA/view?usp=drive_link)
+
+## Education
+
+**B.Tech — Computer Science and Engineering**  
+Parul University, Vadodara, Gujarat · 2022–2026  
+CGPA: **7.71 / 10**
+
+**Senior Secondary Education**  
+SR Junior College, Nizamabad · 2020–2022  
+Percentage: **88.2%**
+
+**Secondary Education**  
+Vedham High School, Bhainsa · 2019–2020  
+CGPA: **10.0 / 10**
+
+## Soft Skills
+
+Communication · Problem Solving · Teamwork · Analytical Thinking · Adaptability · Leadership
+
+---
+
+<div align="center">
+
+## Let's Connect
+
+I'm open to entry-level software development opportunities, learning from fellow developers, and collaborating on meaningful projects.
+
+<a href="mailto:sdbrothers333@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://www.linkedin.com/in/bonthewad-dattatri-6867b2316/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://bonthewad-dattatri-portfolio-f2gl.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-2F80ED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+
+<br />
+
+**Thanks for visiting my profile!**  
+*Have a great day and happy coding!*
+
+</div>
+'''
+path = Path("/mnt/data/README.md")
+path.write_text(readme, encoding="utf-8")
+print(f"Updated README: {path} ({len(readme.splitlines())} lines)")
