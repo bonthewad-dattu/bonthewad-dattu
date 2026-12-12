@@ -12,7 +12,7 @@
 
 **Computer Science graduate · Open to Software Development opportunities**
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2563EB&center=true&vCenter=true&width=700&lines=Code.+Build.+Learn.+Repeat.;Turning+ideas+into+real-world+applications.;Python+Full-Stack+Developer;Always+learning+always+growing." alt="Animated developer quotes" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2563EB&center=true&vCenter=true&width=700&lines=Looking Beyond the Next Line of code.;Code.+Build.+Learn.+Repeat.;Turning+ideas+into+real-world+applications.;Python+Full-Stack+Developer;Always+learning+always+growing." alt="Animated developer quotes" /></a>
 
 </div>
 
