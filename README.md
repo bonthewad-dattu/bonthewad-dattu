@@ -71,7 +71,7 @@ I build responsive web applications and practical software solutions using Pytho
 
 ### 📦 StockWise — Inventory Management System
 
-[![Visit Project](https://img.shields.io/badge/Visit_Project-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://stock-wise-inventory-management-sys.vercel.app/dashboard)
+
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -91,7 +91,6 @@ A responsive inventory management application for monitoring products, suppliers
 
 ### 🏨 HostelEase — Hostel Leave Management System
 
-[![Visit Project](https://img.shields.io/badge/Visit_Project-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hostel-leave-management-system-1.onrender.com)
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
