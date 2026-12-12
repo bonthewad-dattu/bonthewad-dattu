@@ -1,6 +1,4 @@
-from pathlib import Path
-
-readme = r'''<div align="center">
+<div align="center">
 
 # Bonthewad Dattatri
 
@@ -169,6 +167,4 @@ I'm open to entry-level software development opportunities, learning from fellow
 
 </div>
 '''
-path = Path("/mnt/data/README.md")
-path.write_text(readme, encoding="utf-8")
-print(f"Updated README: {path} ({len(readme.splitlines())} lines)")
+
